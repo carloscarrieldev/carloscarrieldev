@@ -24,3 +24,6 @@ Profissional com formação em Análise de Dados e conhecimentos em ferramentas 
 - Joblib
 - Plotly
 - PySpark
+
+## Projetos em destaque
+- [Análise de Vendas de Games] [https://github.com/carloscarrieldev/projeto-vendas-games]
