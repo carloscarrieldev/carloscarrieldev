@@ -1,4 +1,5 @@
-# Prazer, meu nome e Carlos Eduardo
+# Olá! Eu sou Carlos Eduardo
+
 ### Analista de Dados | Python | SQL | Power BI | Looker Studio
 Profissional com formação em Análise de Dados e conhecimentos em ferramentas e linguagens da área. Desenvolvo projetos práticos envolvendo exploração, tratamento e organização de dados, identificação de valores inconsistentes e criação de visualizações para análise das informações.
 
