@@ -15,3 +15,12 @@ Profissional com formação em Análise de Dados e conhecimentos em ferramentas 
 - Looker Studio
 - Google Sheets
 - BigQuery
+
+# Bibliotecas
+- Pandas
+- Matplotlib
+- Seaborn
+- NumPy
+- Joblib
+- Plotly
+- PySpark
