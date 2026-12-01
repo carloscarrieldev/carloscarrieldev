@@ -25,5 +25,7 @@ Profissional com formação em Análise de Dados e conhecimentos em ferramentas 
 - Plotly
 - PySpark
 
-## Projetos em destaque
-- [Análise de Vendas de Games] [https://github.com/carloscarrieldev/projeto-vendas-games]
+## 📂 Projetos em destaque
+- 🎮 [Análise de Vendas de Videogames](https://github.com/carloscarrieldev/projeto-vendas-games)
+- 🚦 [Análise de Sinistros de Trânsito](https://github.com/carloscarrieldev/projeto-sinistros-sp)
+- 🏙️ [Análise de Crimes em Londres](https://github.com/carloscarrieldev/projeto-crimes-londres)
